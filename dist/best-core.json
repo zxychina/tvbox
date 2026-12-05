@@ -157,16 +157,6 @@
       "searchable": "1"
     },
     {
-      "key": "Jrsjs",
-      "name": "⚽Jrs┃球迷",
-      "type": 3,
-      "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.min.js",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/jrk.js",
-      "searchable": "0",
-      "quickSearch": "0"
-    },
-    {
       "key": "天堂",
       "name": "天堂 • APP",
       "type": 3,
@@ -243,7 +233,7 @@
       "name": "👀萌米┃多线",
       "type": 3,
       "api": "csp_AppTTGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA==",
       "searchable": "1",
       "quickSearch": "1",
@@ -329,18 +319,6 @@
       "filterable": "1"
     },
     {
-      "key": "push_agent_6",
-      "name": "手机┃推送",
-      "type": 3,
-      "api": "csp_AweSomeGuard",
-      "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c",
-      "ext": {
-        "sp": "Push"
-      },
-      "searchable": "0",
-      "filterable": "0"
-    },
-    {
       "key": "指南",
       "name": "指南 • 4K",
       "type": 3,
@@ -415,7 +393,7 @@
       "name": "💡流光┃秒播",
       "type": 3,
       "api": "csp_AppSxGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": "rfOb1uAWbkRHp7hdxprG9un3+T/f19e82TUvZMviAElDfhsS/jcju7U0fe1MnN1h63CTaYIPjmEw9C0qVsgBO8um85+eGlSkG/r2q6m0DA==",
       "searchable": "1",
       "quickSearch": "1"
@@ -430,20 +408,6 @@
       "searchable": "1",
       "quickSearch": "1",
       "filterable": "1"
-    },
-    {
-      "key": "夸搜",
-      "name": "😻夸搜┃夸父",
-      "type": 3,
-      "api": "csp_PanSearchGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": {
-        "pan": "quark",
-        "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      },
-      "searchable": "1",
-      "quickSearch": "1"
     },
     {
       "key": "布谷tv",

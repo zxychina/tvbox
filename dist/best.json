@@ -228,22 +228,11 @@
       "filterable": "1"
     },
     {
-      "key": "虎牙直播js",
-      "name": "🐯虎牙┃直播",
-      "type": 3,
-      "api": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/drpy2.js",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": "https://gh-proxy.net/https://raw.githubusercontent.com/fantaiying7/EXT/refs/heads/main/huya2.js",
-      "searchable": "0",
-      "quickSearch": "0",
-      "playerType": "2"
-    },
-    {
       "key": "萌米",
       "name": "👀萌米┃多线",
       "type": 3,
       "api": "csp_AppTTGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": "uqGL1bNENEIVq+dC1p/Y9uWjuA==",
       "searchable": "1",
       "quickSearch": "1",
@@ -329,18 +318,6 @@
       "filterable": "1"
     },
     {
-      "key": "push_agent_6",
-      "name": "手机┃推送",
-      "type": 3,
-      "api": "csp_AweSomeGuard",
-      "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c",
-      "ext": {
-        "sp": "Push"
-      },
-      "searchable": "0",
-      "filterable": "0"
-    },
-    {
       "key": "指南",
       "name": "指南 • 4K",
       "type": 3,
@@ -415,7 +392,7 @@
       "name": "💡流光┃秒播",
       "type": 3,
       "api": "csp_AppSxGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": "rfOb1uAWbkRHp7hdxprG9un3+T/f19e82TUvZMviAElDfhsS/jcju7U0fe1MnN1h63CTaYIPjmEw9C0qVsgBO8um85+eGlSkG/r2q6m0DA==",
       "searchable": "1",
       "quickSearch": "1"
@@ -430,20 +407,6 @@
       "searchable": "1",
       "quickSearch": "1",
       "filterable": "1"
-    },
-    {
-      "key": "夸搜",
-      "name": "😻夸搜┃夸父",
-      "type": 3,
-      "api": "csp_PanSearchGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": {
-        "pan": "quark",
-        "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      },
-      "searchable": "1",
-      "quickSearch": "1"
     },
     {
       "key": "布谷tv",
@@ -505,33 +468,12 @@
       "filterable": "0"
     },
     {
-      "key": "csp_AList",
-      "name": "AList┃网盘",
-      "type": 3,
-      "api": "csp_AList",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": "https://raw.githubusercontent.com/xixifree/xxbox/master/json/alist.json",
-      "searchable": "0",
-      "quickSearch": "0",
-      "filterable": "1"
-    },
-    {
       "key": "Hanime",
       "name": "Hanime",
       "type": 3,
       "api": "csp_Hanime",
       "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
       "searchable": "1"
-    },
-    {
-      "key": "italkbbtv",
-      "name": "ITalkBB • 外",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/xixifree/xxbox/master/py/ITalkBBTV.py",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/spider.jar;md5;1e968489b9ec3fe32f68dcabf95581bb",
-      "searchable": "1",
-      "quickSearch": "1",
-      "filterable": "0"
     },
     {
       "key": "Jable",
@@ -606,21 +548,11 @@
       "filterable": "0"
     },
     {
-      "key": "低端",
-      "name": "⏮️低端┃外剧",
-      "type": 3,
-      "api": "csp_DdrkGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "searchable": "1",
-      "quickSearch": "1",
-      "playerType": "2"
-    },
-    {
       "key": "原创",
       "name": "☀原创┃不卡",
       "type": 3,
       "api": "csp_YCyzGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "1",
       "quickSearch": "1",
       "playerType": "1"
@@ -658,14 +590,6 @@
       "quickSearch": "0"
     },
     {
-      "key": "926",
-      "name": "⚽926┃看球",
-      "type": 3,
-      "api": "csp_kanqiu926Guard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "searchable": "0"
-    },
-    {
       "key": "看球_2",
       "name": "⚽八八┃看球",
       "type": 3,
@@ -686,7 +610,7 @@
       "name": "⚽看球┃直播",
       "type": 3,
       "api": "csp_KanqiuGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "0"
     },
     {
@@ -715,7 +639,7 @@
       "name": "【神秘的哥哥们】",
       "type": 3,
       "api": "csp_DouDouGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "0",
       "quickSearch": "0"
     },
@@ -1149,15 +1073,6 @@
       "filterable": "1"
     },
     {
-      "key": "NanGua",
-      "name": "弹幕 | 南瓜[jar]",
-      "type": 3,
-      "api": "csp_NanGua",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
-      "ext": "null$$$1",
-      "searchable": "1"
-    },
-    {
       "key": "Bdys_spider",
       "name": "弹幕 | 哔滴[jar]",
       "type": 3,
@@ -1398,31 +1313,11 @@
       "searchable": "0"
     },
     {
-      "key": "lf_js_search",
-      "name": "搜索 | 路飞[js]",
-      "type": 3,
-      "api": "https://raw.githubusercontent.com/xixifree/xxbox/master/lib/lf_search3_min.js",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
-      "searchable": "0",
-      "quickSearch": "0",
-      "filterable": "0"
-    },
-    {
       "key": "搬运",
       "name": "搬运 • 4K",
       "type": 3,
       "api": "csp_BanYunDao",
       "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/spider.jar;md5;1e968489b9ec3fe32f68dcabf95581bb",
-      "searchable": "1",
-      "quickSearch": "1"
-    },
-    {
-      "key": "新6V_2",
-      "name": "新6V磁力┃慎用",
-      "type": 3,
-      "api": "csp_SixV",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": "http://www.xb6v.com/",
       "searchable": "1",
       "quickSearch": "1"
     },
@@ -2127,15 +2022,6 @@
       "ext": "https://raw.githubusercontent.com/xixifree/xxbox/master/lib/token.json"
     },
     {
-      "key": "七夜",
-      "name": "阿里 | 七夜[jar]",
-      "type": 3,
-      "api": "csp_Dovx",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
-      "ext": "https://raw.githubusercontent.com/xixifree/xxbox/master/lib/token.json",
-      "searchable": "1"
-    },
-    {
       "key": "小紙條",
       "name": "阿里 | 小紙條[jar]",
       "type": 3,
@@ -2179,17 +2065,6 @@
       "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
       "ext": "https://raw.githubusercontent.com/xixifree/xxbox/master/lib/token.json",
       "searchable": "1"
-    },
-    {
-      "key": "Gitcafe",
-      "name": "阿里 | 纸条[jar]",
-      "type": 3,
-      "api": "csp_Gitcafe",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297",
-      "ext": "https://raw.githubusercontent.com/xixifree/xxbox/master/lib/token.json",
-      "searchable": "1",
-      "quickSearch": "1",
-      "filterable": "0"
     },
     {
       "key": "阿里云盘",
@@ -2275,7 +2150,7 @@
       "name": "🌈优汐┃搜搜",
       "type": 3,
       "api": "csp_UuSsGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": {
         "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
         "from": "4k|auto"
@@ -2325,7 +2200,7 @@
       "name": "🌟立播┃秒播",
       "type": 3,
       "api": "csp_LibvioGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": {
         "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
         "from": "4k|auto"
@@ -2338,7 +2213,7 @@
       "name": "🍄抠抠┃搜搜",
       "type": 3,
       "api": "csp_KkSsGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": {
         "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
         "from": "4k|auto"
@@ -2360,7 +2235,7 @@
       "name": "🍄比特┃手机",
       "type": 3,
       "api": "csp_BttwooGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "1",
       "quickSearch": "1"
     },
@@ -2446,30 +2321,11 @@
       "searchable": "1"
     },
     {
-      "key": "zxzj",
-      "name": "🍊在线┃秒播",
-      "type": 3,
-      "api": "csp_ZxzjGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": "https://www.zxzjhd.com/",
-      "searchable": "1",
-      "quickSearch": "1"
-    },
-    {
       "key": "剧迷",
       "name": "🍊橘猫┃多线",
       "type": 3,
       "api": "csp_JumiTvGuard",
       "jar": "https://ztha.top/TVBox/ztha.jar;md5;fa149671d3bfb3a718b98c77f47cef45",
-      "searchable": "1",
-      "quickSearch": "1"
-    },
-    {
-      "key": "苹果",
-      "name": "🍎苹果┃不卡",
-      "type": 3,
-      "api": "csp_LiteAppleGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
       "searchable": "1",
       "quickSearch": "1"
     },
@@ -2487,16 +2343,7 @@
       "name": "🍓糯米┃秒播",
       "type": 3,
       "api": "csp_NmyswvGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "searchable": "1",
-      "quickSearch": "1"
-    },
-    {
-      "key": "Ysj",
-      "name": "🎀异界┃动漫",
-      "type": 3,
-      "api": "csp_YsjGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "1",
       "quickSearch": "1"
     },
@@ -2800,21 +2647,11 @@
       "quickSearch": "1"
     },
     {
-      "key": "白白",
-      "name": "🐟白白┃秒播",
-      "type": 3,
-      "api": "csp_SbaibaiGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "searchable": "1",
-      "quickSearch": "1",
-      "playerType": "2"
-    },
-    {
       "key": "YpanSo",
       "name": "🐟盘她┃三盘",
       "type": 3,
       "api": "csp_YpanSoGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": {
         "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
         "from": "4k|auto"
@@ -2827,7 +2664,7 @@
       "name": "🐭荐片┃P2P",
       "type": 3,
       "api": "csp_JPJGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "1",
       "quickSearch": "1",
       "playerType": "2"
@@ -2856,16 +2693,6 @@
       "api": "csp_LiveAiDouYuGuard",
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a",
       "searchable": "1"
-    },
-    {
-      "key": "神车",
-      "name": "🐻小熊┃秒播",
-      "type": 3,
-      "api": "csp_AppSKGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": "rfOX1voDIQhH8epBwtCFsq+8syyZ18T30GkibomjS1xHcE9fpWU7oKJ1cO9K0M5hrnOHZ9dKjiJz5HEyTr57RZHCqunfFT7jH/mEy+uqVyo=",
-      "searchable": "1",
-      "quickSearch": "0"
     },
     {
       "key": "PanMarket",
@@ -2905,13 +2732,6 @@
       "playerType": "2"
     },
     {
-      "key": "dbokutv_key",
-      "name": "🐼｜独播库",
-      "type": 3,
-      "api": "https://files.catbox.moe/gd1tos.js",
-      "jar": "https://szyyds.cn/tv/x.jpg;md5;4ce29ce27eeff6a73a230dd92d98ba0c"
-    },
-    {
       "key": "酷狗_3",
       "name": "🐾┃酷狗┃音乐",
       "type": 3,
@@ -2932,7 +2752,7 @@
       "name": "🐾日本┃动漫",
       "type": 3,
       "api": "csp_Anime1Guard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "1",
       "quickSearch": "1"
     },
@@ -2960,19 +2780,6 @@
       "api": "csp_AListGuard",
       "jar": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg;md5;0685987f8e4761ac543ab6365cdcf11a",
       "searchable": "1"
-    },
-    {
-      "key": "xzso",
-      "name": "👻盘它┃三盘",
-      "type": 3,
-      "api": "csp_XzsoGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": {
-        "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      },
-      "searchable": "1",
-      "quickSearch": "1"
     },
     {
       "key": "ChildrenAiTuTu",
@@ -3003,7 +2810,7 @@
       "name": "👽玩偶哥哥┃4K弹幕",
       "type": 3,
       "api": "csp_WoGGGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": {
         "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
         "from": "4k|auto",
@@ -3311,7 +3118,7 @@
       "name": "💮文采┃秒播",
       "type": 3,
       "api": "csp_JpysGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "1",
       "quickSearch": "1",
       "playerType": "2"
@@ -3369,7 +3176,7 @@
       "name": "📔厂长┃不卡",
       "type": 3,
       "api": "csp_NewCzGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "1",
       "quickSearch": "1",
       "playerType": "2"
@@ -3475,24 +3282,11 @@
       "searchable": "1"
     },
     {
-      "key": "YiSo",
-      "name": "😹易搜┃阿狸",
-      "type": 3,
-      "api": "csp_YiSoGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": {
-        "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      },
-      "searchable": "1",
-      "quickSearch": "1"
-    },
-    {
       "key": "YGP",
       "name": "🚀叨观荐影┃预告片",
       "type": 3,
       "api": "csp_YGPGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "searchable": "0",
       "quickSearch": "0"
     },
@@ -3574,19 +3368,6 @@
       "quickSearch": "1"
     },
     {
-      "key": "米搜",
-      "name": "🦋米搜┃夸父",
-      "type": 3,
-      "api": "csp_MIPanSoGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
-      "ext": {
-        "Cloud-drive": "https://raw.githubusercontent.com/xixifree/xxbox/master/tvfan/Cloud-drive.txt",
-        "from": "4k|auto"
-      },
-      "searchable": "1",
-      "quickSearch": "1"
-    },
-    {
       "key": "csp_BLSGod",
       "name": "🧲80S影视",
       "type": 3,
@@ -3644,7 +3425,7 @@
       "name": "🧲新6V┃磁力",
       "type": 3,
       "api": "csp_SixVGuard",
-      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;8432d174d72d5b608ae1bcd16d966847",
+      "jar": "https://raw.githubusercontent.com/xixifree/xxbox/master/jar/fan.txt;md5;5016465ca87e33ac85c3d8468a44fcd5",
       "ext": "https://www.xb6v.com/",
       "searchable": "1",
       "quickSearch": "1"
