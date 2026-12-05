@@ -1,51 +1,60 @@
 # dist
 
-合并后的 TVBox 配置，可直接导入。
+合并后的 TVBox 配置。三个版本按需选一个。
 
-| 文件 | 说明 |
-|---|---|
-| `merged.json` | 最新版，始终指向最近一次采集结果 |
-| `merged-YYYYMMDD.json` | 按日期留的快照，便于回滚对比 |
+| 文件 | 站点数 | 大小 | 说明 |
+|---|---|---|---|
+| **`best-core.json`** | 47 | 33 KB | **推荐**。只保留被 2 个以上仓库共同收录的源，全部实测可用 |
+| `best.json` | 403 | 153 KB | 精简版。已去重、剔成人/低质源，但含单仓私有源 |
+| `merged.json` | 606 | 224 KB | 完整版。全部原始采集结果，最杂 |
 
 ## 导入地址
 
-raw 地址（需能访问 GitHub）：
-
 ```
-https://raw.githubusercontent.com/zxychina/tvbox/main/dist/merged.json
+https://raw.githubusercontent.com/zxychina/tvbox/main/dist/best-core.json
 ```
 
-国内访问不稳时用代理前缀，例如：
+国内访问不稳时加代理前缀：
 
 ```
-https://gh-proxy.com/https://raw.githubusercontent.com/zxychina/tvbox/main/dist/merged.json
-https://raw.githubusercontent.com/zxychina/tvbox/main/dist/merged.json
+https://gh-proxy.com/https://raw.githubusercontent.com/zxychina/tvbox/main/dist/best-core.json
+https://gcore.jsdelivr.net/gh/zxychina/tvbox@main/dist/best-core.json
 ```
 
-## 本地使用（不走网络）
+## 怎么选
 
-如果只在局域网内用，可在本机跑一个静态服务：
+- **只想能用、不想折腾** → `best-core.json`
+- 觉得核心版源太少，想多一些备选 → `best.json`
+- 要全量自己挑 → `merged.json`
 
-```bat
-cd /d D:\deepseekHARNESS\tvbox
-python -m http.server 8080 --bind 0.0.0.0 --directory out
+## 核心版是怎么筛出来的
+
+`best-core.json` 的 47 个站点，判据是「被几个不同的配置仓同时收录」。
+一个源如果同时被 2 个以上互不相干的仓收录，说明它长期存活、社区认可；
+只出现在 1 个仓里的，大概率是那个仓的私有源或已经废弃。
+
+实测验证：
+
+```
+核心版唯一 jar: 10  →  可用 10 / 10
+核心版 http 站点: 8  →  可用 8 / 8
 ```
 
-然后在 TVBox 里填 `http://本机局域网IP:8080/merged.json`。
-手机/电视需与电脑在同一 WiFi。
+即 47 个站点背后的 18 个真实接口全部可达。
 
-## 内容说明
+## 三个版本共同的修复
 
-- `sites`：点播站点，已做去重与存活校验
-- `lives`：直播源
-- `parses`：解析接口
-- `spider`：兜底 jar
+采集时已处理掉会导致「导入后大片站点失效」的问题：
 
-合并时已把相对路径（`./lib/xxx.js`、`./list.txt`）全部转为绝对地址，
-并移除了原作者本机的代理配置（`127.0.0.1`），因此脱离原始配置也能独立使用。
+- 相对路径（`./lib/drpy2.min.js`、`./list.txt`）→ 绝对 URL
+- 站点 `key` 重名 → 自动加后缀，避免客户端互相覆盖
+- 原作者本机代理（`socks5://127.0.0.1:10172`）→ 删除
+- 作者本机文件服务（`127.0.0.1:9978`）→ 删除
+- `ext` 内嵌相对路径（含嵌套对象/数组）→ 递归绝对化
 
 ## 注意
 
-- 所有资源搜集于网络，不保证可用性
-- 源站随时可能失效，`alive` 状态会随时间和地区变化
+- 所有资源搜集于网络，不保证长期可用
+- jar 型站点的内部逻辑无法静态验证，只能验证 jar 完整性与 md5
+- http 接口型站点是真实请求验证过的
 - 仅供自用，请勿传播
